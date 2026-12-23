@@ -1,0 +1,49 @@
+{
+  "name": "Breath of the Hill",
+  "start": 3,
+  "flag": 63,
+  "par": 32,
+  "ground": [
+    [[0, 13], [0, 2], [10, 2], [10, 3.5], [19, 3.5], [24, 2], [31, 2], [31, 8.5], [48, 8.5]],
+    [[55, 7.5], [59, 6], [67, 6], [67, 14]]
+  ],
+  "things": [
+    { "kind": "wind", "box": [6.8, 2, 10, 5.6], "speed": [0, 9] },
+    { "kind": "wind", "box": [27.4, 2, 31, 10.6], "speed": [0, 10.4] },
+    { "kind": "wind", "box": [39.5, 8.5, 45, 12.5], "speed": [-4.6, 0] },
+    { "kind": "wind", "box": [48.6, 2, 54.4, 10], "speed": [2, 8] }
+  ],
+  "berries": [[12.5, 4], [14.5, 4], [16.5, 4], [21.5, 3.25], [30.4, 7], [34, 9]],
+  "walkthrough": [
+    [0, "right"],
+    [1215, "right+split"],
+    [1221, "right"],
+    [1699, "left+gather"],
+    [1843, "right+gather"],
+    [2101, "right"]
+  ],
+  "region": "banks",
+  "place": [68, 84],
+  "sky": { "top": "#a9d8e2", "low": "#fdf3d6" },
+  "picture": { "left": -8, "top": 14.6, "tileWidth": 8, "tileHeight": 16, "tiles": 11 },
+  "scenery": [
+    { "prop": "willow", "x": -3.2, "size": 3.6 },
+    { "prop": "parasol", "x": 1.6, "size": 3.99, "flip": true },
+    { "prop": "marram", "x": 5.4, "size": 0.85 },
+    { "prop": "marram", "x": 11.4, "size": 0.9, "flip": true },
+    { "prop": "parasol", "x": 13.6, "size": 3.7 },
+    { "prop": "driftwood", "x": 15.6, "size": 0.68, "flip": true },
+    { "prop": "parasol", "x": 18.3, "size": 3.23 },
+    { "prop": "driftwood", "x": 20.6, "size": 0.64, "flip": true },
+    { "prop": "marram", "x": 25.4, "size": 1.0 },
+    { "prop": "parasol", "x": 33.2, "size": 4.18, "flip": true },
+    { "prop": "marram", "x": 35.3, "size": 0.9 },
+    { "prop": "marram", "x": 37.6, "size": 0.85, "flip": true },
+    { "prop": "driftwood", "x": 46.4, "size": 0.64 },
+    { "prop": "marram", "x": 47.5, "size": 0.7, "flip": true },
+    { "prop": "willow", "x": 57.4, "size": 3.4 },
+    { "prop": "driftwood", "x": 60.4, "size": 0.68, "flip": true },
+    { "prop": "parasol", "x": 65.2, "size": 3.99 },
+    { "prop": "parasol", "x": 69.6, "size": 3.42, "flip": true }
+  ]
+}

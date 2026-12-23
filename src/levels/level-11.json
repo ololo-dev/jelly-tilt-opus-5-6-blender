@@ -1,0 +1,62 @@
+{
+  "name": "Counterweight Quay",
+  "start": 3,
+  "flag": 82,
+  "par": 34,
+  "ground": [
+    [[0, 13], [0, 5], [7, 5], [12, 3.6], [23, 3.6], [23, -1.5], [33, -1.5], [33, 4.2], [37, 4.2], [41, 3], [53, 3], [53, 7], [62, 7], [67, 5.6], [86, 5.6], [86, 15]]
+  ],
+  "rocks": [
+    [[14, 4.9], [13.6, 6.2], [14.4, 10.6], [19.6, 10.6], [20.4, 6.2], [20, 4.9]],
+    [[46, 6.4], [45.9, 12], [48.1, 12], [48, 6.4]]
+  ],
+  "doors": [
+    {"shape": [[46.5, 3], [46.5, 6.4], [47.5, 6.4], [47.5, 3]], "plate": [43, 46.1], "needs": 7}
+  ],
+  "things": [
+    {"kind": "water", "from": 23, "to": 33, "level": 1.9},
+    {"kind": "bounce", "from": 49.4, "to": 52.8},
+    {"kind": "thorns", "from": 72, "to": 74.6, "height": 0.9}
+  ],
+  "berries": [[5, 5.5], [8, 5.2], [10, 4.6], [21.6, 4.1], [35, 4.7], [39, 4.1], [58, 7.5]],
+  "walkthrough": [
+    [0, "right"],
+    [456, "right+split"],
+    [462, "right"],
+    [873, "right+gather"],
+    [1545, "both+gather"],
+    [1605, "right+gather"],
+    [1780, "right"],
+    [1781, "none"],
+    [1865, "right"],
+    [1948, "both"],
+    [2008, "right"],
+    [2976, "both"],
+    [3036, "right"]
+  ],
+  "region": "ridge",
+  "place": [53, 34],
+  "sky": { "top": "#f0c3a6", "low": "#fff1d2" },
+  "picture": {"left": -8, "top": 14, "tileWidth": 8, "tileHeight": 16, "tiles": 13},
+  "scenery": [
+    {"prop": "cypress", "x": -3.4, "size": 5.19, "flip": true},
+    {"prop": "cypress", "x": -0.3, "size": 4.39},
+    {"prop": "stack", "x": 4.4, "size": 0.78},
+    {"prop": "cypress", "x": 7.5, "size": 4.19},
+    {"prop": "sage", "x": 10.6, "size": 0.85},
+    {"prop": "stack", "x": 34.6, "size": 0.77},
+    {"prop": "cypress", "x": 36.8, "size": 4.38, "flip": true},
+    {"prop": "sage", "x": 39.6, "size": 0.84},
+    {"prop": "stack", "x": 54.1, "size": 0.95},
+    {"prop": "cypress", "x": 57.3, "size": 4.27},
+    {"prop": "sage", "x": 60.4, "size": 0.86, "flip": true},
+    {"prop": "gold-tree", "x": 63.4, "size": 3.64, "flip": true},
+    {"prop": "stack", "x": 65.4, "size": 0.92},
+    {"prop": "cypress", "x": 68.8, "size": 4.76, "flip": true},
+    {"prop": "sage", "x": 75.4, "size": 1.01, "flip": true},
+    {"prop": "sage", "x": 77.3, "size": 0.85, "flip": true},
+    {"prop": "stack", "x": 83.7, "size": 0.77},
+    {"prop": "cypress", "x": 86.6, "size": 4.32},
+    {"prop": "gold-tree", "x": 88.7, "size": 3.43, "flip": true}
+  ]
+}

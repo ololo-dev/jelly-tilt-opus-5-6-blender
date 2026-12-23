@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+.DS_Store
+__pycache__/
+data/
+_site/
+.ololo/
+.claude/

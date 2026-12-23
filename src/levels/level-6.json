@@ -1,0 +1,42 @@
+{
+  "name": "Tipping Tarn",
+  "start": 3,
+  "flag": 58,
+  "par": 32,
+  "ground": [
+    [[0, 13], [0, 4], [6, 4], [7.4, 2.5], [10.6, 2.5], [12, 4], [18, 4], [18, -1.5], [28, -1.5], [28, 5], [35, 5], [35, -1], [48, -1], [48, 7], [52, 7], [55, 6], [62, 6], [62, 16]]
+  ],
+  "things": [
+    { "kind": "water", "from": 6, "to": 12, "level": 3.8 },
+    { "kind": "water", "from": 18, "to": 28, "level": 2.7 },
+    { "kind": "water", "from": 35, "to": 48, "level": 4.2 }
+  ],
+  "berries": [[9.2, 3.2], [14, 4.5], [16, 4.5], [23, 2.9], [30.5, 5.5], [32.5, 5.5], [38.4, 5]],
+  "walkthrough": [
+    [0, "right"],
+    [1383, "both"],
+    [1443, "right"],
+    [2448, "both"],
+    [2508, "right"]
+  ],
+  "region": "banks",
+  "place": [70, 60],
+  "sky": { "top": "#9fd6dc", "low": "#f8f3d2" },
+  "picture": { "left": -8, "top": 14, "tileWidth": 8, "tileHeight": 16, "tiles": 10 },
+  "scenery": [
+    { "prop": "willow", "x": -3.3, "size": 3.7 },
+    { "prop": "marram", "x": 1.3, "size": 1.0, "flip": true },
+    { "prop": "parasol", "x": 4.8, "size": 3.99 },
+    { "prop": "marram", "x": 13.2, "size": 0.85, "flip": true },
+    { "prop": "parasol", "x": 15.2, "size": 3.42 },
+    { "prop": "driftwood", "x": 17.1, "size": 0.64, "flip": true },
+    { "prop": "parasol", "x": 29.4, "size": 3.99 },
+    { "prop": "marram", "x": 31.6, "size": 1.0, "flip": true },
+    { "prop": "driftwood", "x": 34, "size": 0.68 },
+    { "prop": "parasol", "x": 50.2, "size": 4.18, "flip": true },
+    { "prop": "driftwood", "x": 51.7, "size": 0.68 },
+    { "prop": "marram", "x": 55.8, "size": 0.95, "flip": true },
+    { "prop": "willow", "x": 60.2, "size": 3.4 },
+    { "prop": "parasol", "x": 65, "size": 3.99, "flip": true }
+  ]
+}

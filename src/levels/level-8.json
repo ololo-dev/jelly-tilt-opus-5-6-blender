@@ -1,0 +1,53 @@
+{
+  "name": "Needle Burrow",
+  "start": 3,
+  "flag": 63,
+  "par": 20,
+  "ground": [
+    [[0, 12], [0, 4], [7, 4], [12, 2.6], [34, 2.6], [34, 4.4], [49, 4.4]],
+    [[53.6, 4.2], [58, 3], [67, 3], [67, 12]]
+  ],
+  "rocks": [
+    [[14.5, 3.9], [14, 5.2], [14.8, 9.6], [20.4, 9.6], [21, 5.2], [20.5, 3.9]]
+  ],
+  "things": [
+    {"kind": "wind", "box": [22.6, 2.6, 31.6, 5.4], "speed": [0, 9]},
+    {"kind": "thorns", "from": 25.2, "to": 30, "height": 0.6}
+  ],
+  "berries": [[6, 4.5], [8.6, 4.05], [11, 3.4], [27.6, 4.6], [38, 4.9], [41, 4.9], [60.5, 3.5]],
+  "walkthrough": [
+    [0, "right"],
+    [456, "right+split"],
+    [462, "right"],
+    [957, "right+gather"],
+    [1016, "both"],
+    [1076, "right"],
+    [1142, "both"],
+    [1202, "right"]
+  ],
+  "region": "heath",
+  "place": [30, 60],
+  "sky": { "top": "#9da6cf", "low": "#f0d8d6" },
+  "picture": {"left": -8, "top": 12, "tileWidth": 8, "tileHeight": 16, "tiles": 11},
+  "scenery": [
+    {"prop": "birch", "x": -3.4, "size": 4.89},
+    {"prop": "standing-stone", "x": -0.7, "size": 2.37},
+    {"prop": "birch", "x": 1.5, "size": 4.17, "flip": true},
+    {"prop": "heather", "x": 4.9, "size": 0.88},
+    {"prop": "birch", "x": 8.2, "size": 3.65, "flip": true},
+    {"prop": "birch", "x": 10.3, "size": 4.71, "flip": true},
+    {"prop": "heather", "x": 32.3, "size": 0.94},
+    {"prop": "standing-stone", "x": 35.2, "size": 2.0, "flip": true},
+    {"prop": "mushrooms", "x": 37.4, "size": 0.78},
+    {"prop": "birch", "x": 39.3, "size": 4.48},
+    {"prop": "bracken", "x": 42.0, "size": 0.75},
+    {"prop": "birch", "x": 44.5, "size": 3.48},
+    {"prop": "birch", "x": 47.1, "size": 4.3, "flip": true},
+    {"prop": "heather", "x": 54.7, "size": 1.02},
+    {"prop": "standing-stone", "x": 57.0, "size": 2.28},
+    {"prop": "mushrooms", "x": 59.0, "size": 0.92},
+    {"prop": "heather", "x": 64.6, "size": 0.85},
+    {"prop": "birch", "x": 67.6, "size": 4.7, "flip": true},
+    {"prop": "birch", "x": 70.2, "size": 4.66, "flip": true}
+  ]
+}

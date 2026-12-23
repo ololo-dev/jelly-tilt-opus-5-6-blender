@@ -1,0 +1,47 @@
+{
+  "name": "Drum Hollow",
+  "start": 3,
+  "flag": 74,
+  "par": 30,
+  "ground": [
+    [[0, 13], [0, 5], [7, 5], [7, 4], [18, 4], [18, 8], [27, 8]],
+    [[31, 2.5], [42, 2.5]],
+    [[51, 5.5], [59, 5.5], [65, 4], [66.5, 4], [66.5, 6.2], [78, 6.2], [78, 14]]
+  ],
+  "things": [
+    { "kind": "bounce", "from": 8.2, "to": 11.2 },
+    { "kind": "bounce", "from": 14.6, "to": 17.8 },
+    { "kind": "bounce", "from": 31.3, "to": 41.7 }
+  ],
+  "berries": [[10.6, 5.7], [16.6, 7.2], [21, 8.5], [24, 8.5], [34, 6], [56, 6], [62, 5.25]],
+  "walkthrough": [
+    [0, "right"],
+    [1764, "none"],
+    [1884, "right"],
+    [2223, "both"],
+    [2283, "right"]
+  ],
+  "region": "meadow",
+  "place": [49, 79],
+  "sky": { "top": "#d9dcec", "low": "#fbe7cf" },
+  "picture": { "left": -8, "top": 14, "tileWidth": 8, "tileHeight": 16, "tiles": 12 },
+  "scenery": [
+    { "prop": "pine", "x": -3.4, "size": 4.4 },
+    { "prop": "round-tree", "x": 1.4, "size": 3.6, "flip": true },
+    { "prop": "bush", "x": 5.6, "size": 0.95 },
+    { "prop": "fern", "x": 12.4, "size": 0.85, "flip": true },
+    { "prop": "mushrooms", "x": 13.7, "size": 0.8 },
+    { "prop": "round-tree", "x": 19.6, "size": 3.6, "flip": true },
+    { "prop": "bush", "x": 22.6, "size": 1 },
+    { "prop": "pine", "x": 25.4, "size": 4.2, "flip": true },
+    { "prop": "fern", "x": 26.4, "size": 0.8 },
+    { "prop": "pine", "x": 53, "size": 4.5, "flip": true },
+    { "prop": "mushrooms", "x": 56.8, "size": 0.9 },
+    { "prop": "round-tree", "x": 59.8, "size": 3.5, "flip": true },
+    { "prop": "fern", "x": 63.6, "size": 0.85 },
+    { "prop": "bush", "x": 69.2, "size": 1, "flip": true },
+    { "prop": "pine", "x": 71.6, "size": 4.2 },
+    { "prop": "round-tree", "x": 76.4, "size": 3.3, "flip": true },
+    { "prop": "pine", "x": 81, "size": 4.4 }
+  ]
+}

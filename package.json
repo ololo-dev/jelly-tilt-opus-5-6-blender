@@ -1,0 +1,24 @@
+{
+  "name": "lummock",
+  "version": "0.1.0",
+  "description": "Tilt the valley, bump the valley: a lump of jelly finds its way to the flag.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node --test 'test/*.test.js'",
+    "coverage": "node tools/coverage.js",
+    "play": "node tools/play.js",
+    "music": "node tools/music.js",
+    "capture": "node tools/capture.js",
+    "test:page": "node --test 'test/browser/*.test.js'",
+    "art": "node tools/art.js",
+    "record": "node tools/record.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

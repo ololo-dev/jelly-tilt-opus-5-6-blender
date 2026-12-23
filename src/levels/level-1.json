@@ -1,0 +1,43 @@
+{
+  "name": "The First Dip",
+  "start": 3,
+  "flag": 47,
+  "par": 14,
+  "ground": [
+    [[0, 8], [0, 2], [8, 2], [14, 0.5], [20, 0.5], [26, 2], [30, 2], [30, 3.2], [38, 3.2], [44, 1.7], [50, 1.7], [50, 8]]
+  ],
+  "berries": [[11, 1.75], [17, 1], [23, 1.75], [34, 3.7], [41, 2.95]],
+  "walkthrough": [
+    [0, "right"],
+    [698, "both"],
+    [758, "right"]
+  ],
+  "region": "meadow",
+  "place": [11, 80],
+  "sky": { "top": "#cfe5e0", "low": "#f4efda" },
+  "picture": { "left": -16, "top": 13, "tileWidth": 8, "tileHeight": 16, "tiles": 11 },
+  "scenery": [
+    { "prop": "pine", "x": -4.5, "size": 4.6 },
+    { "prop": "round-tree", "x": -1.6, "size": 3.6 },
+    { "prop": "bush", "x": 1.1, "size": 0.95 },
+    { "prop": "round-tree", "x": 5.9, "size": 3.9, "flip": true },
+    { "prop": "fern", "x": 7.6, "size": 0.8 },
+    { "prop": "mushrooms", "x": 11.2, "size": 0.8 },
+    { "prop": "pine", "x": 15.2, "size": 3.9 },
+    { "prop": "pine", "x": 16.7, "size": 5.1, "flip": true },
+    { "prop": "bush", "x": 18.6, "size": 1.05, "flip": true },
+    { "prop": "fern", "x": 21.8, "size": 0.9 },
+    { "prop": "round-tree", "x": 24.6, "size": 3.3 },
+    { "prop": "mushrooms", "x": 28.2, "size": 0.95, "flip": true },
+    { "prop": "bush", "x": 31.4, "size": 0.9 },
+    { "prop": "pine", "x": 33.4, "size": 4.4 },
+    { "prop": "fern", "x": 34.9, "size": 0.85, "flip": true },
+    { "prop": "round-tree", "x": 37.2, "size": 3.7 },
+    { "prop": "bush", "x": 41.3, "size": 1.0 },
+    { "prop": "pine", "x": 43.1, "size": 4.3, "flip": true },
+    { "prop": "mushrooms", "x": 44.9, "size": 0.85 },
+    { "prop": "fern", "x": 49.1, "size": 0.8 },
+    { "prop": "round-tree", "x": 52.2, "size": 3.5 },
+    { "prop": "pine", "x": 55, "size": 4.7 }
+  ]
+}
